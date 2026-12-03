@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:53:18.050102+00:00",
+  "generatedAt": "2026-12-03T14:04:55.386815+00:00",
   "season": 2026,
   "seasonType": "regular",
   "games": [
@@ -1648,6 +1648,828 @@
       ]
     },
     {
+      "gameId": 401869533,
+      "startDate": "2026-12-05T01:00:00.000Z",
+      "homeTeam": "Utah",
+      "awayTeam": "Texas Tech",
+      "teams": [
+        {
+          "team": "Utah",
+          "opponent": "Texas Tech",
+          "homeAway": "home",
+          "players": [
+            {
+              "playerId": "5105849",
+              "name": "Devon Dampier",
+              "category": "passing",
+              "statType": "YDS",
+              "label": "Passing Yards",
+              "seasonAvg": 244.0,
+              "recentGames": [
+                253.0,
+                393.0,
+                206.0,
+                204.0,
+                278.0
+              ],
+              "recentAvg": 266.8,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.411,
+              "opponentRecentValue": 0.408,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 75,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.001,
+              "projected": 257.9,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5105849",
+              "name": "Devon Dampier",
+              "category": "passing",
+              "statType": "TD",
+              "label": "Passing TDs",
+              "seasonAvg": 2.4,
+              "recentGames": [
+                2.0,
+                5.0,
+                2.0,
+                0.0,
+                2.0
+              ],
+              "recentAvg": 2.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.411,
+              "opponentRecentValue": 0.408,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 75,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.001,
+              "projected": 2.3,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5173431",
+              "name": "Wayshawn Parker",
+              "category": "rushing",
+              "statType": "YDS",
+              "label": "Rushing Yards",
+              "seasonAvg": 63.8,
+              "recentGames": [
+                30.0,
+                1.0,
+                174.0,
+                47.0,
+                1.0
+              ],
+              "recentAvg": 50.6,
+              "opponentMatchupMetric": "defense.rushingPlays.successRate",
+              "opponentValue": 0.335,
+              "opponentRecentValue": 0.285,
+              "leagueAvgValue": 0.415,
+              "opponentRank": 7,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.759,
+              "projected": 42.4,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5105849",
+              "name": "Devon Dampier",
+              "category": "rushing",
+              "statType": "YDS",
+              "label": "Rushing Yards",
+              "seasonAvg": 56.2,
+              "recentGames": [
+                34.0,
+                29.0,
+                21.0,
+                150.0,
+                62.0
+              ],
+              "recentAvg": 59.2,
+              "opponentMatchupMetric": "defense.rushingPlays.successRate",
+              "opponentValue": 0.335,
+              "opponentRecentValue": 0.285,
+              "leagueAvgValue": 0.415,
+              "opponentRank": 7,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.759,
+              "projected": 44.0,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4869422",
+              "name": "Braden Pegan",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 71.0,
+              "recentGames": [
+                122.0,
+                134.0,
+                29.0,
+                37.0,
+                75.0
+              ],
+              "recentAvg": 79.4,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.411,
+              "opponentRecentValue": 0.408,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 75,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.001,
+              "projected": 76.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4869422",
+              "name": "Braden Pegan",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 4.5,
+              "recentGames": [
+                8.0,
+                5.0,
+                2.0,
+                2.0,
+                2.0
+              ],
+              "recentAvg": 3.8,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.411,
+              "opponentRecentValue": 0.408,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 75,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.001,
+              "projected": 4.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4871040",
+              "name": "Creed Whittemore",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 38.6,
+              "recentGames": [
+                41.0,
+                43.0,
+                44.0,
+                53.0,
+                20.0
+              ],
+              "recentAvg": 40.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.411,
+              "opponentRecentValue": 0.408,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 75,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.001,
+              "projected": 39.6,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "4871040",
+              "name": "Creed Whittemore",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 2.6,
+              "recentGames": [
+                2.0,
+                2.0,
+                3.0,
+                4.0,
+                4.0
+              ],
+              "recentAvg": 3.0,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.411,
+              "opponentRecentValue": 0.408,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 75,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.001,
+              "projected": 2.8,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "4900351",
+              "name": "Noah Bennee",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 40.1,
+              "recentGames": [
+                113.0,
+                28.0,
+                18.0,
+                42.0,
+                38.0
+              ],
+              "recentAvg": 47.8,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.411,
+              "opponentRecentValue": 0.408,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 75,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.001,
+              "projected": 44.8,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4900351",
+              "name": "Noah Bennee",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 2.6,
+              "recentGames": [
+                4.0,
+                2.0,
+                2.0,
+                5.0,
+                2.0
+              ],
+              "recentAvg": 3.0,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.411,
+              "opponentRecentValue": 0.408,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 75,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.001,
+              "projected": 2.8,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4597311",
+              "name": "Trey Reynolds",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 5.6,
+              "recentGames": [
+                10.0,
+                4.0,
+                8.0,
+                9.0,
+                3.0
+              ],
+              "recentAvg": 6.8,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.174,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 111,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.153,
+              "projected": 7.3,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4597311",
+              "name": "Trey Reynolds",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.0,
+              "recentGames": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.174,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 111,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.153,
+              "projected": 0.0,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5078818",
+              "name": "Johnathan Hall",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 5.3,
+              "recentGames": [
+                3.0,
+                8.0,
+                8.0,
+                5.0,
+                3.0
+              ],
+              "recentAvg": 5.4,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.174,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 111,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.153,
+              "projected": 6.2,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5078818",
+              "name": "Johnathan Hall",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.2,
+              "recentGames": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "recentAvg": 0.2,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.174,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 111,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.153,
+              "projected": 0.2,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5219993",
+              "name": "Rabbit Evans",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 5.0,
+              "recentGames": [
+                4.0,
+                6.0,
+                2.0,
+                6.0,
+                7.0
+              ],
+              "recentAvg": 5.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.174,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 111,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.153,
+              "projected": 5.8,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5219993",
+              "name": "Rabbit Evans",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.1,
+              "recentGames": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.2,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.174,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 111,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.153,
+              "projected": 0.2,
+              "confidence": "Low"
+            }
+          ]
+        },
+        {
+          "team": "Texas Tech",
+          "opponent": "Utah",
+          "homeAway": "away",
+          "players": [
+            {
+              "playerId": "5126468",
+              "name": "Will Hammond",
+              "category": "passing",
+              "statType": "YDS",
+              "label": "Passing Yards",
+              "seasonAvg": 174.4,
+              "recentGames": [
+                189.0,
+                5.0,
+                224.0,
+                134.0,
+                227.0
+              ],
+              "recentAvg": 155.8,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.336,
+              "opponentRecentValue": 0.342,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 2,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.827,
+              "projected": 135.0,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5126468",
+              "name": "Will Hammond",
+              "category": "passing",
+              "statType": "TD",
+              "label": "Passing TDs",
+              "seasonAvg": 0.7,
+              "recentGames": [
+                1.0,
+                0.0,
+                1.0,
+                1.0,
+                0.0
+              ],
+              "recentAvg": 0.6,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.336,
+              "opponentRecentValue": 0.342,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 2,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.827,
+              "projected": 0.5,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5086393",
+              "name": "J'Koby Williams",
+              "category": "rushing",
+              "statType": "YDS",
+              "label": "Rushing Yards",
+              "seasonAvg": 100.6,
+              "recentGames": [
+                160.0,
+                124.0,
+                36.0,
+                88.0,
+                81.0
+              ],
+              "recentAvg": 97.8,
+              "opponentMatchupMetric": "defense.rushingPlays.successRate",
+              "opponentValue": 0.402,
+              "opponentRecentValue": 0.482,
+              "leagueAvgValue": 0.415,
+              "opponentRank": 54,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.046,
+              "projected": 103.5,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4773919",
+              "name": "Thomas Castellanos",
+              "category": "rushing",
+              "statType": "YDS",
+              "label": "Rushing Yards",
+              "seasonAvg": 47.0,
+              "recentGames": [
+                15.0,
+                117.0,
+                102.0,
+                38.0,
+                26.0
+              ],
+              "recentAvg": 59.6,
+              "opponentMatchupMetric": "defense.rushingPlays.successRate",
+              "opponentValue": 0.402,
+              "opponentRecentValue": 0.482,
+              "leagueAvgValue": 0.415,
+              "opponentRank": 54,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.046,
+              "projected": 57.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4923295",
+              "name": "Kenny Johnson",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 66.9,
+              "recentGames": [
+                84.0,
+                75.0,
+                60.0,
+                8.0,
+                81.0
+              ],
+              "recentAvg": 61.6,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.336,
+              "opponentRecentValue": 0.342,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 2,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.827,
+              "projected": 52.7,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4923295",
+              "name": "Kenny Johnson",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 4.0,
+              "recentGames": [
+                5.0,
+                3.0,
+                3.0,
+                1.0,
+                7.0
+              ],
+              "recentAvg": 3.8,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.336,
+              "opponentRecentValue": 0.342,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 2,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.827,
+              "projected": 3.2,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5079492",
+              "name": "Micah Hudson",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 35.3,
+              "recentGames": [
+                76.0,
+                89.0,
+                18.0,
+                16.0,
+                12.0
+              ],
+              "recentAvg": 42.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.336,
+              "opponentRecentValue": 0.342,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 2,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.827,
+              "projected": 32.6,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5079492",
+              "name": "Micah Hudson",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 1.9,
+              "recentGames": [
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+              ],
+              "recentAvg": 2.0,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.336,
+              "opponentRecentValue": 0.342,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 2,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.827,
+              "projected": 1.6,
+              "confidence": "High"
+            },
+            {
+              "playerId": "4867887",
+              "name": "Terrance Carter",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 35.1,
+              "recentGames": [
+                42.0,
+                81.0,
+                24.0,
+                67.0,
+                14.0
+              ],
+              "recentAvg": 45.6,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.336,
+              "opponentRecentValue": 0.342,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 2,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.827,
+              "projected": 34.2,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4867887",
+              "name": "Terrance Carter",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 3.3,
+              "recentGames": [
+                3.0,
+                4.0,
+                3.0,
+                8.0,
+                3.0
+              ],
+              "recentAvg": 4.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": 0.336,
+              "opponentRecentValue": 0.342,
+              "leagueAvgValue": 0.41,
+              "opponentRank": 2,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 0.827,
+              "projected": 3.2,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5084891",
+              "name": "Austin Romaine",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 8.9,
+              "recentGames": [
+                15.0,
+                8.0,
+                8.0,
+                7.0,
+                11.0
+              ],
+              "recentAvg": 9.8,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.156,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 81,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.034,
+              "projected": 9.8,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5084891",
+              "name": "Austin Romaine",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.1,
+              "recentGames": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.5
+              ],
+              "recentAvg": 0.1,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.156,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 81,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.034,
+              "projected": 0.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4833626",
+              "name": "Ben Roberts",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 8.4,
+              "recentGames": [
+                7.0,
+                13.0,
+                4.0,
+                4.0,
+                11.0
+              ],
+              "recentAvg": 7.8,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.156,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 81,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.034,
+              "projected": 8.3,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4833626",
+              "name": "Ben Roberts",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.1,
+              "recentGames": [
+                0.0,
+                0.5,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.1,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.156,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 81,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.034,
+              "projected": 0.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "4908551",
+              "name": "John Curry",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 4.8,
+              "recentGames": [
+                4.0,
+                3.0,
+                3.0,
+                7.0,
+                3.0
+              ],
+              "recentAvg": 4.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.156,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 81,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.034,
+              "projected": 4.4,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "4908551",
+              "name": "John Curry",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.1,
+              "recentGames": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": 0.156,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": 81,
+              "totalTeamsRanked": 138,
+              "matchupFactor": 1.034,
+              "projected": 0.0,
+              "confidence": "Low"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "gameId": 401869542,
       "startDate": "2026-12-05T01:00:00.000Z",
       "homeTeam": "Boise State",
@@ -1741,13 +2563,13 @@
               "label": "Rushing Yards",
               "seasonAvg": 75.8,
               "recentGames": [
-                93.0,
+                64.0,
                 73.0,
                 17.0,
                 98.0,
                 102.0
               ],
-              "recentAvg": 76.6,
+              "recentAvg": 70.8,
               "opponentMatchupMetric": "defense.rushingPlays.successRate",
               "opponentValue": 0.481,
               "opponentRecentValue": 0.394,
@@ -1755,7 +2577,7 @@
               "opponentRank": 129,
               "totalTeamsRanked": 138,
               "matchupFactor": 1.076,
-              "projected": 82.0,
+              "projected": 78.3,
               "confidence": "Low"
             },
             {
@@ -2470,828 +3292,6 @@
       ]
     },
     {
-      "gameId": 401869533,
-      "startDate": "2026-12-05T01:00:00.000Z",
-      "homeTeam": "Utah",
-      "awayTeam": "Texas Tech",
-      "teams": [
-        {
-          "team": "Utah",
-          "opponent": "Texas Tech",
-          "homeAway": "home",
-          "players": [
-            {
-              "playerId": "5105849",
-              "name": "Devon Dampier",
-              "category": "passing",
-              "statType": "YDS",
-              "label": "Passing Yards",
-              "seasonAvg": 244.0,
-              "recentGames": [
-                393.0,
-                253.0,
-                206.0,
-                204.0,
-                278.0
-              ],
-              "recentAvg": 266.8,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.411,
-              "opponentRecentValue": 0.408,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 75,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.001,
-              "projected": 257.9,
-              "confidence": "Medium"
-            },
-            {
-              "playerId": "5105849",
-              "name": "Devon Dampier",
-              "category": "passing",
-              "statType": "TD",
-              "label": "Passing TDs",
-              "seasonAvg": 2.4,
-              "recentGames": [
-                5.0,
-                2.0,
-                2.0,
-                0.0,
-                2.0
-              ],
-              "recentAvg": 2.2,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.411,
-              "opponentRecentValue": 0.408,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 75,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.001,
-              "projected": 2.3,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5173431",
-              "name": "Wayshawn Parker",
-              "category": "rushing",
-              "statType": "YDS",
-              "label": "Rushing Yards",
-              "seasonAvg": 63.8,
-              "recentGames": [
-                1.0,
-                30.0,
-                174.0,
-                47.0,
-                1.0
-              ],
-              "recentAvg": 50.6,
-              "opponentMatchupMetric": "defense.rushingPlays.successRate",
-              "opponentValue": 0.335,
-              "opponentRecentValue": 0.285,
-              "leagueAvgValue": 0.415,
-              "opponentRank": 7,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.759,
-              "projected": 42.4,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5105849",
-              "name": "Devon Dampier",
-              "category": "rushing",
-              "statType": "YDS",
-              "label": "Rushing Yards",
-              "seasonAvg": 56.2,
-              "recentGames": [
-                29.0,
-                34.0,
-                21.0,
-                150.0,
-                62.0
-              ],
-              "recentAvg": 59.2,
-              "opponentMatchupMetric": "defense.rushingPlays.successRate",
-              "opponentValue": 0.335,
-              "opponentRecentValue": 0.285,
-              "leagueAvgValue": 0.415,
-              "opponentRank": 7,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.759,
-              "projected": 44.0,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4869422",
-              "name": "Braden Pegan",
-              "category": "receiving",
-              "statType": "YDS",
-              "label": "Receiving Yards",
-              "seasonAvg": 71.0,
-              "recentGames": [
-                134.0,
-                122.0,
-                29.0,
-                37.0,
-                75.0
-              ],
-              "recentAvg": 79.4,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.411,
-              "opponentRecentValue": 0.408,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 75,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.001,
-              "projected": 76.1,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4869422",
-              "name": "Braden Pegan",
-              "category": "receiving",
-              "statType": "REC",
-              "label": "Receptions",
-              "seasonAvg": 4.5,
-              "recentGames": [
-                5.0,
-                8.0,
-                2.0,
-                2.0,
-                2.0
-              ],
-              "recentAvg": 3.8,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.411,
-              "opponentRecentValue": 0.408,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 75,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.001,
-              "projected": 4.1,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4871040",
-              "name": "Creed Whittemore",
-              "category": "receiving",
-              "statType": "YDS",
-              "label": "Receiving Yards",
-              "seasonAvg": 38.6,
-              "recentGames": [
-                41.0,
-                43.0,
-                44.0,
-                53.0,
-                20.0
-              ],
-              "recentAvg": 40.2,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.411,
-              "opponentRecentValue": 0.408,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 75,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.001,
-              "projected": 39.6,
-              "confidence": "Medium"
-            },
-            {
-              "playerId": "4871040",
-              "name": "Creed Whittemore",
-              "category": "receiving",
-              "statType": "REC",
-              "label": "Receptions",
-              "seasonAvg": 2.6,
-              "recentGames": [
-                2.0,
-                2.0,
-                3.0,
-                4.0,
-                4.0
-              ],
-              "recentAvg": 3.0,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.411,
-              "opponentRecentValue": 0.408,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 75,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.001,
-              "projected": 2.8,
-              "confidence": "Medium"
-            },
-            {
-              "playerId": "4900351",
-              "name": "Noah Bennee",
-              "category": "receiving",
-              "statType": "YDS",
-              "label": "Receiving Yards",
-              "seasonAvg": 40.1,
-              "recentGames": [
-                113.0,
-                28.0,
-                18.0,
-                42.0,
-                38.0
-              ],
-              "recentAvg": 47.8,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.411,
-              "opponentRecentValue": 0.408,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 75,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.001,
-              "projected": 44.8,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4900351",
-              "name": "Noah Bennee",
-              "category": "receiving",
-              "statType": "REC",
-              "label": "Receptions",
-              "seasonAvg": 2.6,
-              "recentGames": [
-                4.0,
-                2.0,
-                2.0,
-                5.0,
-                2.0
-              ],
-              "recentAvg": 3.0,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.411,
-              "opponentRecentValue": 0.408,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 75,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.001,
-              "projected": 2.8,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4597311",
-              "name": "Trey Reynolds",
-              "category": "defensive",
-              "statType": "TOT",
-              "label": "Total Tackles",
-              "seasonAvg": 5.6,
-              "recentGames": [
-                4.0,
-                10.0,
-                8.0,
-                9.0,
-                3.0
-              ],
-              "recentAvg": 6.8,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.174,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 111,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.153,
-              "projected": 7.3,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4597311",
-              "name": "Trey Reynolds",
-              "category": "defensive",
-              "statType": "SACKS",
-              "label": "Sacks",
-              "seasonAvg": 0.0,
-              "recentGames": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-              ],
-              "recentAvg": 0.0,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.174,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 111,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.153,
-              "projected": 0.0,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5078818",
-              "name": "Johnathan Hall",
-              "category": "defensive",
-              "statType": "TOT",
-              "label": "Total Tackles",
-              "seasonAvg": 5.3,
-              "recentGames": [
-                8.0,
-                3.0,
-                8.0,
-                5.0,
-                3.0
-              ],
-              "recentAvg": 5.4,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.174,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 111,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.153,
-              "projected": 6.2,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5078818",
-              "name": "Johnathan Hall",
-              "category": "defensive",
-              "statType": "SACKS",
-              "label": "Sacks",
-              "seasonAvg": 0.2,
-              "recentGames": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                1.0
-              ],
-              "recentAvg": 0.2,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.174,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 111,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.153,
-              "projected": 0.2,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5219993",
-              "name": "Rabbit Evans",
-              "category": "defensive",
-              "statType": "TOT",
-              "label": "Total Tackles",
-              "seasonAvg": 5.0,
-              "recentGames": [
-                6.0,
-                4.0,
-                2.0,
-                6.0,
-                7.0
-              ],
-              "recentAvg": 5.0,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.174,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 111,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.153,
-              "projected": 5.8,
-              "confidence": "Medium"
-            },
-            {
-              "playerId": "5219993",
-              "name": "Rabbit Evans",
-              "category": "defensive",
-              "statType": "SACKS",
-              "label": "Sacks",
-              "seasonAvg": 0.1,
-              "recentGames": [
-                0.0,
-                1.0,
-                0.0,
-                0.0,
-                0.0
-              ],
-              "recentAvg": 0.2,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.174,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 111,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.153,
-              "projected": 0.2,
-              "confidence": "Low"
-            }
-          ]
-        },
-        {
-          "team": "Texas Tech",
-          "opponent": "Utah",
-          "homeAway": "away",
-          "players": [
-            {
-              "playerId": "5126468",
-              "name": "Will Hammond",
-              "category": "passing",
-              "statType": "YDS",
-              "label": "Passing Yards",
-              "seasonAvg": 174.4,
-              "recentGames": [
-                189.0,
-                224.0,
-                5.0,
-                134.0,
-                227.0
-              ],
-              "recentAvg": 155.8,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.336,
-              "opponentRecentValue": 0.342,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 2,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.827,
-              "projected": 135.0,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5126468",
-              "name": "Will Hammond",
-              "category": "passing",
-              "statType": "TD",
-              "label": "Passing TDs",
-              "seasonAvg": 0.7,
-              "recentGames": [
-                1.0,
-                1.0,
-                0.0,
-                1.0,
-                0.0
-              ],
-              "recentAvg": 0.6,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.336,
-              "opponentRecentValue": 0.342,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 2,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.827,
-              "projected": 0.5,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5086393",
-              "name": "J'Koby Williams",
-              "category": "rushing",
-              "statType": "YDS",
-              "label": "Rushing Yards",
-              "seasonAvg": 100.6,
-              "recentGames": [
-                160.0,
-                36.0,
-                124.0,
-                88.0,
-                81.0
-              ],
-              "recentAvg": 97.8,
-              "opponentMatchupMetric": "defense.rushingPlays.successRate",
-              "opponentValue": 0.402,
-              "opponentRecentValue": 0.482,
-              "leagueAvgValue": 0.415,
-              "opponentRank": 54,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.046,
-              "projected": 103.5,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4773919",
-              "name": "Thomas Castellanos",
-              "category": "rushing",
-              "statType": "YDS",
-              "label": "Rushing Yards",
-              "seasonAvg": 47.0,
-              "recentGames": [
-                15.0,
-                117.0,
-                102.0,
-                26.0,
-                38.0
-              ],
-              "recentAvg": 59.6,
-              "opponentMatchupMetric": "defense.rushingPlays.successRate",
-              "opponentValue": 0.402,
-              "opponentRecentValue": 0.482,
-              "leagueAvgValue": 0.415,
-              "opponentRank": 54,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.046,
-              "projected": 57.1,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4923295",
-              "name": "Kenny Johnson",
-              "category": "receiving",
-              "statType": "YDS",
-              "label": "Receiving Yards",
-              "seasonAvg": 66.9,
-              "recentGames": [
-                84.0,
-                60.0,
-                75.0,
-                8.0,
-                81.0
-              ],
-              "recentAvg": 61.6,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.336,
-              "opponentRecentValue": 0.342,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 2,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.827,
-              "projected": 52.7,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4923295",
-              "name": "Kenny Johnson",
-              "category": "receiving",
-              "statType": "REC",
-              "label": "Receptions",
-              "seasonAvg": 4.0,
-              "recentGames": [
-                5.0,
-                3.0,
-                3.0,
-                1.0,
-                7.0
-              ],
-              "recentAvg": 3.8,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.336,
-              "opponentRecentValue": 0.342,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 2,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.827,
-              "projected": 3.2,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5079492",
-              "name": "Micah Hudson",
-              "category": "receiving",
-              "statType": "YDS",
-              "label": "Receiving Yards",
-              "seasonAvg": 35.3,
-              "recentGames": [
-                76.0,
-                18.0,
-                89.0,
-                16.0,
-                12.0
-              ],
-              "recentAvg": 42.2,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.336,
-              "opponentRecentValue": 0.342,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 2,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.827,
-              "projected": 32.6,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5079492",
-              "name": "Micah Hudson",
-              "category": "receiving",
-              "statType": "REC",
-              "label": "Receptions",
-              "seasonAvg": 1.9,
-              "recentGames": [
-                2.0,
-                2.0,
-                2.0,
-                2.0,
-                2.0
-              ],
-              "recentAvg": 2.0,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.336,
-              "opponentRecentValue": 0.342,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 2,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.827,
-              "projected": 1.6,
-              "confidence": "High"
-            },
-            {
-              "playerId": "4867887",
-              "name": "Terrance Carter",
-              "category": "receiving",
-              "statType": "YDS",
-              "label": "Receiving Yards",
-              "seasonAvg": 35.1,
-              "recentGames": [
-                42.0,
-                81.0,
-                24.0,
-                67.0,
-                14.0
-              ],
-              "recentAvg": 45.6,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.336,
-              "opponentRecentValue": 0.342,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 2,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.827,
-              "projected": 34.2,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4867887",
-              "name": "Terrance Carter",
-              "category": "receiving",
-              "statType": "REC",
-              "label": "Receptions",
-              "seasonAvg": 3.3,
-              "recentGames": [
-                3.0,
-                4.0,
-                3.0,
-                8.0,
-                3.0
-              ],
-              "recentAvg": 4.2,
-              "opponentMatchupMetric": "defense.passingPlays.successRate",
-              "opponentValue": 0.336,
-              "opponentRecentValue": 0.342,
-              "leagueAvgValue": 0.41,
-              "opponentRank": 2,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 0.827,
-              "projected": 3.2,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "5084891",
-              "name": "Austin Romaine",
-              "category": "defensive",
-              "statType": "TOT",
-              "label": "Total Tackles",
-              "seasonAvg": 8.9,
-              "recentGames": [
-                15.0,
-                8.0,
-                8.0,
-                7.0,
-                11.0
-              ],
-              "recentAvg": 9.8,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.156,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 81,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.034,
-              "projected": 9.8,
-              "confidence": "Medium"
-            },
-            {
-              "playerId": "5084891",
-              "name": "Austin Romaine",
-              "category": "defensive",
-              "statType": "SACKS",
-              "label": "Sacks",
-              "seasonAvg": 0.1,
-              "recentGames": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.5
-              ],
-              "recentAvg": 0.1,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.156,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 81,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.034,
-              "projected": 0.1,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4833626",
-              "name": "Ben Roberts",
-              "category": "defensive",
-              "statType": "TOT",
-              "label": "Total Tackles",
-              "seasonAvg": 8.4,
-              "recentGames": [
-                7.0,
-                4.0,
-                13.0,
-                4.0,
-                11.0
-              ],
-              "recentAvg": 7.8,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.156,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 81,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.034,
-              "projected": 8.3,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4833626",
-              "name": "Ben Roberts",
-              "category": "defensive",
-              "statType": "SACKS",
-              "label": "Sacks",
-              "seasonAvg": 0.1,
-              "recentGames": [
-                0.0,
-                0.0,
-                0.5,
-                0.0,
-                0.0
-              ],
-              "recentAvg": 0.1,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.156,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 81,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.034,
-              "projected": 0.1,
-              "confidence": "Low"
-            },
-            {
-              "playerId": "4908551",
-              "name": "John Curry",
-              "category": "defensive",
-              "statType": "TOT",
-              "label": "Total Tackles",
-              "seasonAvg": 4.8,
-              "recentGames": [
-                4.0,
-                3.0,
-                3.0,
-                7.0,
-                3.0
-              ],
-              "recentAvg": 4.0,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.156,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 81,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.034,
-              "projected": 4.4,
-              "confidence": "Medium"
-            },
-            {
-              "playerId": "4908551",
-              "name": "John Curry",
-              "category": "defensive",
-              "statType": "SACKS",
-              "label": "Sacks",
-              "seasonAvg": 0.1,
-              "recentGames": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0
-              ],
-              "recentAvg": 0.0,
-              "opponentMatchupMetric": "offense.havoc.total",
-              "opponentValue": 0.156,
-              "opponentRecentValue": null,
-              "leagueAvgValue": 0.151,
-              "opponentRank": 81,
-              "totalTeamsRanked": 138,
-              "matchupFactor": 1.034,
-              "projected": 0.0,
-              "confidence": "Low"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "gameId": 401874049,
       "startDate": "2026-12-05T02:00:00.000Z",
       "homeTeam": "New Mexico",
@@ -3361,8 +3361,8 @@
               "seasonAvg": 67.5,
               "recentGames": [
                 77.0,
-                41.0,
                 115.0,
+                41.0,
                 63.0,
                 8.0
               ],
@@ -3411,8 +3411,8 @@
               "seasonAvg": 49.0,
               "recentGames": [
                 8.0,
-                18.0,
                 100.0,
+                18.0,
                 102.0,
                 62.0
               ],
@@ -3436,8 +3436,8 @@
               "seasonAvg": 3.3,
               "recentGames": [
                 2.0,
-                2.0,
                 6.0,
+                2.0,
                 3.0,
                 2.0
               ],
@@ -3462,8 +3462,8 @@
               "recentGames": [
                 63.0,
                 26.0,
-                78.0,
                 46.0,
+                78.0,
                 34.0
               ],
               "recentAvg": 49.4,
@@ -3487,8 +3487,8 @@
               "recentGames": [
                 2.0,
                 4.0,
-                5.0,
                 2.0,
+                5.0,
                 4.0
               ],
               "recentAvg": 3.4,
@@ -3561,8 +3561,8 @@
               "seasonAvg": 6.8,
               "recentGames": [
                 6.0,
-                3.0,
                 12.0,
+                3.0,
                 3.0,
                 9.0
               ],
@@ -3611,8 +3611,8 @@
               "seasonAvg": 5.0,
               "recentGames": [
                 4.0,
-                6.0,
                 11.0,
+                6.0,
                 2.0,
                 3.0
               ],
@@ -3661,8 +3661,8 @@
               "seasonAvg": 4.1,
               "recentGames": [
                 6.0,
-                9.0,
                 5.0,
+                9.0,
                 3.0,
                 1.0
               ],
@@ -3717,10 +3717,10 @@
               "label": "Passing Yards",
               "seasonAvg": 186.7,
               "recentGames": [
-                198.0,
                 124.0,
-                228.0,
+                198.0,
                 97.0,
+                228.0,
                 210.0
               ],
               "recentAvg": 171.4,
@@ -3742,10 +3742,10 @@
               "label": "Passing TDs",
               "seasonAvg": 1.6,
               "recentGames": [
-                2.0,
                 1.0,
                 2.0,
                 1.0,
+                2.0,
                 1.0
               ],
               "recentAvg": 1.4,
@@ -3769,8 +3769,8 @@
               "recentGames": [
                 8.0,
                 8.0,
-                34.0,
                 35.0,
+                34.0,
                 80.0
               ],
               "recentAvg": 33.0,
@@ -3792,10 +3792,10 @@
               "label": "Rushing Yards",
               "seasonAvg": 41.6,
               "recentGames": [
-                34.0,
                 91.0,
-                61.0,
+                34.0,
                 16.0,
+                61.0,
                 34.0
               ],
               "recentAvg": 47.2,
@@ -3817,10 +3817,10 @@
               "label": "Receiving Yards",
               "seasonAvg": 70.2,
               "recentGames": [
-                71.0,
                 16.0,
-                53.0,
+                71.0,
                 8.0,
+                53.0,
                 134.0
               ],
               "recentAvg": 56.4,
@@ -3842,8 +3842,8 @@
               "label": "Receptions",
               "seasonAvg": 4.8,
               "recentGames": [
-                4.0,
                 1.0,
+                4.0,
                 2.0,
                 2.0,
                 7.0
@@ -3867,13 +3867,13 @@
               "label": "Receiving Yards",
               "seasonAvg": 38.3,
               "recentGames": [
-                23.0,
-                57.0,
+                85.0,
                 30.0,
+                57.0,
                 42.0,
                 16.0
               ],
-              "recentAvg": 33.6,
+              "recentAvg": 46.0,
               "opponentMatchupMetric": "defense.passingPlays.successRate",
               "opponentValue": 0.343,
               "opponentRecentValue": 0.376,
@@ -3881,7 +3881,7 @@
               "opponentRank": 4,
               "totalTeamsRanked": 138,
               "matchupFactor": 0.869,
-              "projected": 30.9,
+              "projected": 37.3,
               "confidence": "Low"
             },
             {
@@ -3892,13 +3892,13 @@
               "label": "Receptions",
               "seasonAvg": 3.0,
               "recentGames": [
+                6.0,
                 2.0,
                 4.0,
-                2.0,
                 4.0,
                 2.0
               ],
-              "recentAvg": 2.8,
+              "recentAvg": 3.6,
               "opponentMatchupMetric": "defense.passingPlays.successRate",
               "opponentValue": 0.343,
               "opponentRecentValue": 0.376,
@@ -3906,8 +3906,8 @@
               "opponentRank": 4,
               "totalTeamsRanked": 138,
               "matchupFactor": 0.869,
-              "projected": 2.5,
-              "confidence": "Medium"
+              "projected": 2.9,
+              "confidence": "Low"
             },
             {
               "playerId": "4832952",
@@ -3917,10 +3917,10 @@
               "label": "Receiving Yards",
               "seasonAvg": 32.6,
               "recentGames": [
-                19.0,
                 11.0,
-                44.0,
+                19.0,
                 34.0,
+                44.0,
                 38.0
               ],
               "recentAvg": 29.2,
@@ -3942,10 +3942,10 @@
               "label": "Receptions",
               "seasonAvg": 2.5,
               "recentGames": [
-                4.0,
                 2.0,
-                1.0,
                 4.0,
+                4.0,
+                1.0,
                 1.0
               ],
               "recentAvg": 2.4,
@@ -3967,10 +3967,10 @@
               "label": "Total Tackles",
               "seasonAvg": 6.8,
               "recentGames": [
+                11.0,
                 4.0,
-                11.0,
-                11.0,
                 5.0,
+                11.0,
                 2.0
               ],
               "recentAvg": 6.6,
@@ -3992,8 +3992,8 @@
               "label": "Sacks",
               "seasonAvg": 0.3,
               "recentGames": [
-                0.0,
                 0.5,
+                0.0,
                 0.0,
                 0.0,
                 0.0
@@ -4017,10 +4017,10 @@
               "label": "Total Tackles",
               "seasonAvg": 5.7,
               "recentGames": [
-                10.0,
                 4.0,
-                6.0,
+                10.0,
                 3.0,
+                6.0,
                 6.0
               ],
               "recentAvg": 5.8,
@@ -4042,8 +4042,8 @@
               "label": "Sacks",
               "seasonAvg": 0.2,
               "recentGames": [
-                1.0,
                 0.0,
+                1.0,
                 0.0,
                 0.0,
                 0.0
@@ -4067,13 +4067,13 @@
               "label": "Total Tackles",
               "seasonAvg": 5.5,
               "recentGames": [
-                4.0,
-                11.0,
+                5.0,
                 8.0,
+                11.0,
                 10.0,
                 3.0
               ],
-              "recentAvg": 7.2,
+              "recentAvg": 7.4,
               "opponentMatchupMetric": "offense.havoc.total",
               "opponentValue": 0.137,
               "opponentRecentValue": null,
@@ -4081,7 +4081,7 @@
               "opponentRank": 38,
               "totalTeamsRanked": 138,
               "matchupFactor": 0.908,
-              "projected": 5.9,
+              "projected": 6.0,
               "confidence": "Low"
             },
             {
@@ -4093,8 +4093,8 @@
               "seasonAvg": 0.1,
               "recentGames": [
                 0.0,
-                1.0,
                 0.5,
+                1.0,
                 0.0,
                 0.0
               ],
@@ -4133,8 +4133,8 @@
               "seasonAvg": 148.5,
               "recentGames": [
                 88.0,
-                48.0,
                 140.0,
+                48.0,
                 170.0,
                 171.0
               ],
@@ -4183,8 +4183,8 @@
               "seasonAvg": 120.0,
               "recentGames": [
                 130.0,
-                209.0,
                 146.0,
+                209.0,
                 106.0,
                 137.0
               ],
@@ -4233,8 +4233,8 @@
               "seasonAvg": 62.4,
               "recentGames": [
                 36.0,
-                14.0,
                 58.0,
+                14.0,
                 90.0,
                 17.0
               ],
@@ -4258,8 +4258,8 @@
               "seasonAvg": 4.9,
               "recentGames": [
                 4.0,
-                1.0,
                 5.0,
+                1.0,
                 7.0,
                 2.0
               ],
@@ -4284,8 +4284,8 @@
               "recentGames": [
                 10.0,
                 3.0,
-                5.0,
                 30.0,
+                5.0,
                 77.0
               ],
               "recentAvg": 25.0,
@@ -4309,8 +4309,8 @@
               "recentGames": [
                 1.0,
                 1.0,
-                1.0,
                 2.0,
+                1.0,
                 4.0
               ],
               "recentAvg": 1.8,
@@ -4332,10 +4332,10 @@
               "label": "Receiving Yards",
               "seasonAvg": 31.7,
               "recentGames": [
-                7.0,
                 5.0,
-                30.0,
+                7.0,
                 29.0,
+                30.0,
                 28.0
               ],
               "recentAvg": 19.8,
@@ -4357,10 +4357,10 @@
               "label": "Receptions",
               "seasonAvg": 2.8,
               "recentGames": [
+                1.0,
                 2.0,
-                1.0,
-                1.0,
                 3.0,
+                1.0,
                 2.0
               ],
               "recentAvg": 1.8,
@@ -4383,8 +4383,8 @@
               "seasonAvg": 8.2,
               "recentGames": [
                 9.0,
-                9.0,
                 5.0,
+                9.0,
                 12.0,
                 11.0
               ],
@@ -4433,8 +4433,8 @@
               "seasonAvg": 6.7,
               "recentGames": [
                 4.0,
-                8.0,
                 3.0,
+                8.0,
                 11.0,
                 4.0
               ],
@@ -4483,8 +4483,8 @@
               "seasonAvg": 6.4,
               "recentGames": [
                 4.0,
-                5.0,
                 2.0,
+                5.0,
                 6.0,
                 6.0
               ],
@@ -4539,8 +4539,8 @@
               "label": "Passing Yards",
               "seasonAvg": 241.9,
               "recentGames": [
-                191.0,
                 391.0,
+                191.0,
                 197.0,
                 211.0,
                 203.0
@@ -4564,8 +4564,8 @@
               "label": "Passing TDs",
               "seasonAvg": 1.8,
               "recentGames": [
-                1.0,
                 3.0,
+                1.0,
                 1.0,
                 2.0,
                 0.0
@@ -4589,8 +4589,8 @@
               "label": "Rushing Yards",
               "seasonAvg": 80.9,
               "recentGames": [
-                35.0,
                 183.0,
+                35.0,
                 83.0,
                 109.0,
                 32.0
@@ -4639,8 +4639,8 @@
               "label": "Receiving Yards",
               "seasonAvg": 75.1,
               "recentGames": [
-                37.0,
                 124.0,
+                37.0,
                 144.0,
                 53.0,
                 35.0
@@ -4664,8 +4664,8 @@
               "label": "Receptions",
               "seasonAvg": 4.8,
               "recentGames": [
-                2.0,
                 8.0,
+                2.0,
                 7.0,
                 4.0,
                 2.0
@@ -4690,8 +4690,8 @@
               "seasonAvg": 49.2,
               "recentGames": [
                 133.0,
-                15.0,
                 107.0,
+                15.0,
                 4.0,
                 60.0
               ],
@@ -4715,8 +4715,8 @@
               "seasonAvg": 3.0,
               "recentGames": [
                 6.0,
-                1.0,
                 7.0,
+                1.0,
                 1.0,
                 4.0
               ],
@@ -4740,8 +4740,8 @@
               "seasonAvg": 30.3,
               "recentGames": [
                 35.0,
-                39.0,
                 41.0,
+                39.0,
                 65.0,
                 28.0
               ],
@@ -4765,8 +4765,8 @@
               "seasonAvg": 2.5,
               "recentGames": [
                 1.0,
-                2.0,
                 4.0,
+                2.0,
                 7.0,
                 2.0
               ],
@@ -4839,8 +4839,8 @@
               "label": "Total Tackles",
               "seasonAvg": 7.2,
               "recentGames": [
-                3.0,
                 6.0,
+                3.0,
                 3.0,
                 10.0,
                 7.0
@@ -4889,8 +4889,8 @@
               "label": "Total Tackles",
               "seasonAvg": 5.6,
               "recentGames": [
-                1.0,
                 3.0,
+                1.0,
                 3.0,
                 4.0,
                 13.0
@@ -4936,26 +4936,6 @@
       ]
     },
     {
-      "gameId": 401935693,
-      "startDate": "2026-12-05T17:00:00.000Z",
-      "homeTeam": "Southeastern Oklahoma State",
-      "awayTeam": "Central Missouri",
-      "teams": [
-        {
-          "team": "Southeastern Oklahoma State",
-          "opponent": "Central Missouri",
-          "homeAway": "home",
-          "players": []
-        },
-        {
-          "team": "Central Missouri",
-          "opponent": "Southeastern Oklahoma State",
-          "homeAway": "away",
-          "players": []
-        }
-      ]
-    },
-    {
       "gameId": 401858318,
       "startDate": "2026-12-05T17:00:00.000Z",
       "homeTeam": "Miami",
@@ -4975,8 +4955,8 @@
               "seasonAvg": 312.9,
               "recentGames": [
                 227.0,
-                276.0,
                 382.0,
+                276.0,
                 431.0,
                 274.0
               ],
@@ -5000,8 +4980,8 @@
               "seasonAvg": 2.8,
               "recentGames": [
                 1.0,
-                3.0,
                 1.0,
+                3.0,
                 5.0,
                 3.0
               ],
@@ -5025,8 +5005,8 @@
               "seasonAvg": 59.3,
               "recentGames": [
                 77.0,
-                57.0,
                 23.0,
+                57.0,
                 52.0,
                 43.0
               ],
@@ -5050,8 +5030,8 @@
               "seasonAvg": 52.6,
               "recentGames": [
                 63.0,
-                14.0,
                 71.0,
+                14.0,
                 7.0,
                 51.0
               ],
@@ -5125,8 +5105,8 @@
               "seasonAvg": 65.2,
               "recentGames": [
                 98.0,
-                92.0,
                 134.0,
+                92.0,
                 113.0,
                 71.0
               ],
@@ -5150,8 +5130,8 @@
               "seasonAvg": 5.1,
               "recentGames": [
                 5.0,
-                10.0,
                 8.0,
+                10.0,
                 8.0,
                 4.0
               ],
@@ -5175,8 +5155,8 @@
               "seasonAvg": 47.4,
               "recentGames": [
                 39.0,
-                17.0,
                 56.0,
+                17.0,
                 173.0,
                 12.0
               ],
@@ -5200,8 +5180,8 @@
               "seasonAvg": 3.5,
               "recentGames": [
                 3.0,
-                2.0,
                 6.0,
+                2.0,
                 8.0,
                 3.0
               ],
@@ -5225,8 +5205,8 @@
               "seasonAvg": 6.7,
               "recentGames": [
                 6.0,
-                12.0,
                 11.0,
+                12.0,
                 4.0,
                 9.0
               ],
@@ -5275,8 +5255,8 @@
               "seasonAvg": 4.5,
               "recentGames": [
                 1.0,
-                4.0,
                 6.0,
+                4.0,
                 4.0,
                 9.0
               ],
@@ -5325,8 +5305,8 @@
               "seasonAvg": 4.5,
               "recentGames": [
                 6.0,
-                8.0,
                 4.0,
+                8.0,
                 2.0,
                 9.0
               ],
@@ -5382,8 +5362,8 @@
               "seasonAvg": 265.2,
               "recentGames": [
                 216.0,
-                225.0,
                 229.0,
+                225.0,
                 324.0,
                 201.0
               ],
@@ -5432,8 +5412,8 @@
               "seasonAvg": 53.7,
               "recentGames": [
                 40.0,
-                91.0,
                 48.0,
+                91.0,
                 98.0,
                 77.0
               ],
@@ -5457,8 +5437,8 @@
               "seasonAvg": 45.3,
               "recentGames": [
                 82.0,
-                64.0,
                 17.0,
+                64.0,
                 105.0,
                 30.0
               ],
@@ -5482,8 +5462,8 @@
               "seasonAvg": 115.5,
               "recentGames": [
                 86.0,
-                194.0,
                 136.0,
+                194.0,
                 145.0,
                 94.0
               ],
@@ -5507,8 +5487,8 @@
               "seasonAvg": 7.3,
               "recentGames": [
                 5.0,
-                9.0,
                 8.0,
+                9.0,
                 8.0,
                 6.0
               ],
@@ -5632,8 +5612,8 @@
               "seasonAvg": 5.8,
               "recentGames": [
                 8.0,
-                4.0,
                 3.0,
+                4.0,
                 3.0,
                 4.0
               ],
@@ -5682,8 +5662,8 @@
               "seasonAvg": 5.7,
               "recentGames": [
                 9.0,
-                6.0,
                 3.0,
+                6.0,
                 6.0,
                 4.0
               ],
@@ -5732,8 +5712,8 @@
               "seasonAvg": 5.2,
               "recentGames": [
                 7.0,
-                7.0,
                 4.0,
+                7.0,
                 3.0,
                 2.0
               ],
@@ -5778,6 +5758,26 @@
       ]
     },
     {
+      "gameId": 401935693,
+      "startDate": "2026-12-05T17:00:00.000Z",
+      "homeTeam": "Southeastern Oklahoma State",
+      "awayTeam": "Central Missouri",
+      "teams": [
+        {
+          "team": "Southeastern Oklahoma State",
+          "opponent": "Central Missouri",
+          "homeAway": "home",
+          "players": []
+        },
+        {
+          "team": "Central Missouri",
+          "opponent": "Southeastern Oklahoma State",
+          "homeAway": "away",
+          "players": []
+        }
+      ]
+    },
+    {
       "gameId": 401937273,
       "startDate": "2026-12-05T17:00:00.000Z",
       "homeTeam": "SUNY Cortland",
@@ -5798,22 +5798,824 @@
       ]
     },
     {
-      "gameId": 401937275,
+      "gameId": 401934104,
       "startDate": "2026-12-05T17:00:00.000Z",
-      "homeTeam": "Baldwin Wallace",
-      "awayTeam": "Utica",
+      "homeTeam": "Mercer",
+      "awayTeam": "North Dakota",
       "teams": [
         {
-          "team": "Baldwin Wallace",
-          "opponent": "Utica",
+          "team": "Mercer",
+          "opponent": "North Dakota",
           "homeAway": "home",
-          "players": []
+          "players": [
+            {
+              "playerId": "5193282",
+              "name": "JP Pickles",
+              "category": "passing",
+              "statType": "YDS",
+              "label": "Passing Yards",
+              "seasonAvg": 88.9,
+              "recentGames": [
+                100.0,
+                110.0,
+                65.0,
+                34.0,
+                77.0
+              ],
+              "recentAvg": 77.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.391,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.955,
+              "projected": 78.2,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5193282",
+              "name": "JP Pickles",
+              "category": "passing",
+              "statType": "TD",
+              "label": "Passing TDs",
+              "seasonAvg": 0.9,
+              "recentGames": [
+                0.0,
+                2.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "recentAvg": 0.8,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.391,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.955,
+              "projected": 0.8,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5437957",
+              "name": "Zahmari Palode-Gary",
+              "category": "rushing",
+              "statType": "YDS",
+              "label": "Rushing Yards",
+              "seasonAvg": 80.9,
+              "recentGames": [
+                18.0,
+                249.0,
+                96.0,
+                18.0,
+                130.0
+              ],
+              "recentAvg": 102.2,
+              "opponentMatchupMetric": "defense.rushingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.474,
+              "leagueAvgValue": 0.415,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.143,
+              "projected": 107.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5193282",
+              "name": "JP Pickles",
+              "category": "rushing",
+              "statType": "YDS",
+              "label": "Rushing Yards",
+              "seasonAvg": 80.1,
+              "recentGames": [
+                105.0,
+                73.0,
+                198.0,
+                66.0,
+                130.0
+              ],
+              "recentAvg": 114.4,
+              "opponentMatchupMetric": "defense.rushingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.474,
+              "leagueAvgValue": 0.415,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.143,
+              "projected": 115.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5153401",
+              "name": "Brayden Smith",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 67.9,
+              "recentGames": [
+                72.0,
+                73.0,
+                21.0,
+                58.0,
+                68.0
+              ],
+              "recentAvg": 58.4,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.391,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.955,
+              "projected": 59.4,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5153401",
+              "name": "Brayden Smith",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 4.8,
+              "recentGames": [
+                1.0,
+                8.0,
+                5.0,
+                3.0,
+                6.0
+              ],
+              "recentAvg": 4.6,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.391,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.955,
+              "projected": 4.5,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5092806",
+              "name": "Travion Solomon",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 37.0,
+              "recentGames": [
+                120.0,
+                24.0,
+                44.0,
+                46.0,
+                27.0
+              ],
+              "recentAvg": 52.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.391,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.955,
+              "projected": 44.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5092806",
+              "name": "Travion Solomon",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 2.9,
+              "recentGames": [
+                6.0,
+                1.0,
+                3.0,
+                2.0,
+                3.0
+              ],
+              "recentAvg": 3.0,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.391,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.955,
+              "projected": 2.8,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5417142",
+              "name": "Eric Rasheed",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 19.8,
+              "recentGames": [
+                7.0,
+                40.0,
+                13.0,
+                40.0,
+                8.0
+              ],
+              "recentAvg": 21.6,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.391,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.955,
+              "projected": 20.0,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5417142",
+              "name": "Eric Rasheed",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 2.2,
+              "recentGames": [
+                1.0,
+                5.0,
+                1.0,
+                3.0,
+                1.0
+              ],
+              "recentAvg": 2.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.391,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.955,
+              "projected": 2.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5300933",
+              "name": "Jyarius Carter",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 8.3,
+              "recentGames": [
+                8.0,
+                5.0,
+                17.0,
+                5.0,
+                6.0
+              ],
+              "recentAvg": 8.2,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 8.3,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5300933",
+              "name": "Jyarius Carter",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.3,
+              "recentGames": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.2,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 0.2,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5441268",
+              "name": "Ronin Dangler",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 6.6,
+              "recentGames": [
+                7.0,
+                9.0,
+                5.0,
+                1.0,
+                9.0
+              ],
+              "recentAvg": 6.2,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 6.4,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5441268",
+              "name": "Ronin Dangler",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.6,
+              "recentGames": [
+                3.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "recentAvg": 0.8,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 0.7,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5233886",
+              "name": "Jeremy Richardson",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 5.1,
+              "recentGames": [
+                3.0,
+                6.0,
+                4.0,
+                3.0,
+                10.0
+              ],
+              "recentAvg": 5.2,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 5.2,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5233886",
+              "name": "Jeremy Richardson",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.0,
+              "recentGames": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 0.0,
+              "confidence": "Low"
+            }
+          ]
         },
         {
-          "team": "Utica",
-          "opponent": "Baldwin Wallace",
+          "team": "North Dakota",
+          "opponent": "Mercer",
           "homeAway": "away",
-          "players": []
+          "players": [
+            {
+              "playerId": "5155528",
+              "name": "Jerry Kaminski",
+              "category": "passing",
+              "statType": "YDS",
+              "label": "Passing Yards",
+              "seasonAvg": 238.8,
+              "recentGames": [
+                387.0,
+                106.0,
+                236.0,
+                381.0,
+                152.0
+              ],
+              "recentAvg": 252.4,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.369,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.9,
+              "projected": 222.3,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5155528",
+              "name": "Jerry Kaminski",
+              "category": "passing",
+              "statType": "TD",
+              "label": "Passing TDs",
+              "seasonAvg": 2.5,
+              "recentGames": [
+                4.0,
+                1.0,
+                2.0,
+                4.0,
+                0.0
+              ],
+              "recentAvg": 2.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.369,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.9,
+              "projected": 2.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5301479",
+              "name": "Charles Langama",
+              "category": "rushing",
+              "statType": "YDS",
+              "label": "Rushing Yards",
+              "seasonAvg": 72.3,
+              "recentGames": [
+                88.0,
+                27.0,
+                234.0,
+                19.0,
+                48.0
+              ],
+              "recentAvg": 83.2,
+              "opponentMatchupMetric": "defense.rushingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.39,
+              "leagueAvgValue": 0.415,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.94,
+              "projected": 74.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5227709",
+              "name": "Matt Lawson",
+              "category": "rushing",
+              "statType": "YDS",
+              "label": "Rushing Yards",
+              "seasonAvg": 52.1,
+              "recentGames": [
+                48.0,
+                34.0,
+                25.0,
+                7.0,
+                57.0
+              ],
+              "recentAvg": 34.2,
+              "opponentMatchupMetric": "defense.rushingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.39,
+              "leagueAvgValue": 0.415,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.94,
+              "projected": 38.9,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5227872",
+              "name": "Deng Deng",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 76.2,
+              "recentGames": [
+                134.0,
+                59.0,
+                86.0,
+                101.0,
+                80.0
+              ],
+              "recentAvg": 92.0,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.369,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.9,
+              "projected": 77.2,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5227872",
+              "name": "Deng Deng",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 4.8,
+              "recentGames": [
+                7.0,
+                4.0,
+                3.0,
+                6.0,
+                5.0
+              ],
+              "recentAvg": 5.0,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.369,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.9,
+              "projected": 4.4,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5155530",
+              "name": "Korey Tai",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 48.8,
+              "recentGames": [
+                44.0,
+                6.0,
+                55.0,
+                62.0,
+                19.0
+              ],
+              "recentAvg": 37.2,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.369,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.9,
+              "projected": 37.7,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5155530",
+              "name": "Korey Tai",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 3.5,
+              "recentGames": [
+                3.0,
+                1.0,
+                2.0,
+                8.0,
+                3.0
+              ],
+              "recentAvg": 3.4,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.369,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.9,
+              "projected": 3.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5296471",
+              "name": "Cameron Weir",
+              "category": "receiving",
+              "statType": "YDS",
+              "label": "Receiving Yards",
+              "seasonAvg": 32.8,
+              "recentGames": [
+                61.0,
+                8.0,
+                64.0,
+                64.0,
+                21.0
+              ],
+              "recentAvg": 43.6,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.369,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.9,
+              "projected": 35.4,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5296471",
+              "name": "Cameron Weir",
+              "category": "receiving",
+              "statType": "REC",
+              "label": "Receptions",
+              "seasonAvg": 2.4,
+              "recentGames": [
+                3.0,
+                1.0,
+                2.0,
+                4.0,
+                2.0
+              ],
+              "recentAvg": 2.4,
+              "opponentMatchupMetric": "defense.passingPlays.successRate",
+              "opponentValue": null,
+              "opponentRecentValue": 0.369,
+              "leagueAvgValue": 0.41,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 0.9,
+              "projected": 2.2,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5155537",
+              "name": "Ethan Boll",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 6.2,
+              "recentGames": [
+                7.0,
+                5.0,
+                3.0,
+                4.0,
+                11.0
+              ],
+              "recentAvg": 6.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 6.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5155537",
+              "name": "Ethan Boll",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.2,
+              "recentGames": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 0.1,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5228032",
+              "name": "Michael Devereaux",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 5.6,
+              "recentGames": [
+                7.0,
+                10.0,
+                5.0,
+                4.0,
+                7.0
+              ],
+              "recentAvg": 6.6,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 6.2,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5228032",
+              "name": "Michael Devereaux",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.1,
+              "recentGames": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 0.0,
+              "confidence": "Low"
+            },
+            {
+              "playerId": "5155527",
+              "name": "Tyler Erkman",
+              "category": "defensive",
+              "statType": "TOT",
+              "label": "Total Tackles",
+              "seasonAvg": 5.6,
+              "recentGames": [
+                5.0,
+                9.0,
+                5.0,
+                7.0,
+                7.0
+              ],
+              "recentAvg": 6.6,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 6.2,
+              "confidence": "Medium"
+            },
+            {
+              "playerId": "5155527",
+              "name": "Tyler Erkman",
+              "category": "defensive",
+              "statType": "SACKS",
+              "label": "Sacks",
+              "seasonAvg": 0.0,
+              "recentGames": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "recentAvg": 0.0,
+              "opponentMatchupMetric": "offense.havoc.total",
+              "opponentValue": null,
+              "opponentRecentValue": null,
+              "leagueAvgValue": 0.151,
+              "opponentRank": null,
+              "totalTeamsRanked": null,
+              "matchupFactor": 1.0,
+              "projected": 0.0,
+              "confidence": "Low"
+            }
+          ]
         }
       ]
     }
