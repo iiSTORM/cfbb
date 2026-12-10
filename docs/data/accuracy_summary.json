@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T01:57:03.139120+00:00",
-  "settledCount": 1475,
-  "assumedZeroCount": 1023,
-  "pendingCount": 160,
+  "generatedAt": "2026-12-10T13:52:11.047959+00:00",
+  "settledCount": 1507,
+  "assumedZeroCount": 1055,
+  "pendingCount": 128,
   "meanError": -3.86,
   "meanAbsError": 17.31,
   "medianAbsError": 2.4,
