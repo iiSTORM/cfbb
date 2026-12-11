@@ -37694,11 +37694,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.965,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -304.8,
+      "absError": 304.8,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37719,11 +37719,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.965,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.6,
+      "absError": 2.6,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37744,11 +37744,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 0.978,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -52.7,
+      "absError": 52.7,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37769,11 +37769,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 0.978,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -44.7,
+      "absError": 44.7,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37794,11 +37794,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.965,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -110.3,
+      "absError": 110.3,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37819,11 +37819,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.965,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -7.9,
+      "absError": 7.9,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37844,11 +37844,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.965,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -84.0,
+      "absError": 84.0,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37869,11 +37869,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.965,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.0,
+      "absError": 6.0,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37894,11 +37894,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.965,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -52.7,
+      "absError": 52.7,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37919,11 +37919,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.965,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.9,
+      "absError": 3.9,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37944,11 +37944,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -5.8,
+      "absError": 5.8,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37969,11 +37969,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -37994,11 +37994,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.5,
+      "absError": 3.5,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38019,11 +38019,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.1,
+      "absError": 0.1,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38044,11 +38044,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.9,
+      "absError": 3.9,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38069,11 +38069,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38094,11 +38094,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.894,
       "confidence": "High",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -222.9,
+      "absError": 222.9,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38119,11 +38119,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.894,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -1.5,
+      "absError": 1.5,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38144,11 +38144,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 0.817,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -52.2,
+      "absError": 52.2,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38169,11 +38169,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 0.817,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -44.0,
+      "absError": 44.0,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38194,11 +38194,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.894,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -111.5,
+      "absError": 111.5,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38219,11 +38219,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.894,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.5,
+      "absError": 6.5,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38244,11 +38244,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.894,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -61.0,
+      "absError": 61.0,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38269,11 +38269,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.894,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.7,
+      "absError": 2.7,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38294,11 +38294,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.894,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -39.6,
+      "absError": 39.6,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38319,11 +38319,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.894,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.6,
+      "absError": 2.6,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38344,11 +38344,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.7,
+      "absError": 3.7,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38369,11 +38369,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.1,
+      "absError": 0.1,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38394,11 +38394,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -4.2,
+      "absError": 4.2,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38419,11 +38419,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38444,11 +38444,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.6,
+      "absError": 3.6,
+      "assumedZero": true
     },
     {
       "gameId": 401858318,
@@ -38469,11 +38469,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38494,11 +38494,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.851,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -113.6,
+      "absError": 113.6,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38519,11 +38519,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.851,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.8,
+      "absError": 0.8,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38544,11 +38544,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 0.75,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -101.5,
+      "absError": 101.5,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38569,11 +38569,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 0.75,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -38.4,
+      "absError": 38.4,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38594,11 +38594,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.851,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -43.2,
+      "absError": 43.2,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38619,11 +38619,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.851,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.6,
+      "absError": 3.6,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38644,11 +38644,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.851,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -22.7,
+      "absError": 22.7,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38669,11 +38669,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.851,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -1.7,
+      "absError": 1.7,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38694,11 +38694,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.851,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -20.9,
+      "absError": 20.9,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38719,11 +38719,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.851,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -1.9,
+      "absError": 1.9,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38744,11 +38744,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.881,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -7.8,
+      "absError": 7.8,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38769,11 +38769,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.881,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38794,11 +38794,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.881,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -5.5,
+      "absError": 5.5,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38819,11 +38819,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.881,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38844,11 +38844,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.881,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -4.7,
+      "absError": 4.7,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38869,11 +38869,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 0.881,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38894,11 +38894,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.939,
       "confidence": "High",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -213.2,
+      "absError": 213.2,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38919,11 +38919,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.939,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -1.5,
+      "absError": 1.5,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38944,11 +38944,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 1.082,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -73.7,
+      "absError": 73.7,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38969,11 +38969,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 1.082,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -78.3,
+      "absError": 78.3,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -38994,11 +38994,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.939,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -65.5,
+      "absError": 65.5,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39019,11 +39019,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.939,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.8,
+      "absError": 3.8,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39044,11 +39044,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.939,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -54.4,
+      "absError": 54.4,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39069,11 +39069,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.939,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.3,
+      "absError": 3.3,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39094,11 +39094,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.939,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -34.8,
+      "absError": 34.8,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39119,11 +39119,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.939,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.7,
+      "absError": 2.7,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39144,11 +39144,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.027,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -7.6,
+      "absError": 7.6,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39169,11 +39169,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.027,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39194,11 +39194,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.027,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.8,
+      "absError": 6.8,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39219,11 +39219,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.027,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.2,
+      "absError": 0.2,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39244,11 +39244,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.027,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.2,
+      "absError": 6.2,
+      "assumedZero": true
     },
     {
       "gameId": 401869536,
@@ -39269,11 +39269,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.027,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.1,
+      "absError": 0.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39294,11 +39294,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.906,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -244.6,
+      "absError": 244.6,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39319,11 +39319,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.906,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.1,
+      "absError": 2.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39344,11 +39344,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 1.022,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -75.7,
+      "absError": 75.7,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39369,11 +39369,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 1.022,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -51.4,
+      "absError": 51.4,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39394,11 +39394,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.906,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -84.3,
+      "absError": 84.3,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39419,11 +39419,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.906,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -5.5,
+      "absError": 5.5,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39444,11 +39444,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.906,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -30.7,
+      "absError": 30.7,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39469,11 +39469,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.906,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.2,
+      "absError": 2.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39494,11 +39494,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.906,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -28.7,
+      "absError": 28.7,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39519,11 +39519,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.906,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.4,
+      "absError": 3.4,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39544,11 +39544,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.5,
+      "absError": 6.5,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39569,11 +39569,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39594,11 +39594,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.9,
+      "absError": 6.9,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39619,11 +39619,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39644,11 +39644,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -5.3,
+      "absError": 5.3,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39669,11 +39669,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.2,
+      "absError": 0.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39694,11 +39694,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 1.203,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -358.1,
+      "absError": 358.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39719,11 +39719,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 1.203,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.5,
+      "absError": 3.5,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39744,11 +39744,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 1.35,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -69.4,
+      "absError": 69.4,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39769,11 +39769,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 1.35,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -70.9,
+      "absError": 70.9,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39794,11 +39794,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 1.203,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -90.2,
+      "absError": 90.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39819,11 +39819,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 1.203,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.8,
+      "absError": 6.8,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39844,11 +39844,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 1.203,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -84.1,
+      "absError": 84.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39869,11 +39869,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 1.203,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.2,
+      "absError": 6.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39894,11 +39894,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 1.203,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -69.5,
+      "absError": 69.5,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39919,11 +39919,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 1.203,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.1,
+      "absError": 6.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39944,11 +39944,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -5.9,
+      "absError": 5.9,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39969,11 +39969,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -39994,11 +39994,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -5.3,
+      "absError": 5.3,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -40019,11 +40019,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -40044,11 +40044,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -5.2,
+      "absError": 5.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934110,
@@ -40069,11 +40069,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40094,11 +40094,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.955,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -78.2,
+      "absError": 78.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40119,11 +40119,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.955,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.8,
+      "absError": 0.8,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40144,11 +40144,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 1.143,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -107.1,
+      "absError": 107.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40169,11 +40169,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 1.143,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -115.1,
+      "absError": 115.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40194,11 +40194,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.955,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -59.4,
+      "absError": 59.4,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40219,11 +40219,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.955,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -4.5,
+      "absError": 4.5,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40244,11 +40244,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.955,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -44.1,
+      "absError": 44.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40269,11 +40269,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.955,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.8,
+      "absError": 2.8,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40294,11 +40294,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.955,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -20.0,
+      "absError": 20.0,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40319,11 +40319,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.955,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.1,
+      "absError": 2.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40344,11 +40344,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -8.3,
+      "absError": 8.3,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40369,11 +40369,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.2,
+      "absError": 0.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40394,11 +40394,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.4,
+      "absError": 6.4,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40419,11 +40419,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.7,
+      "absError": 0.7,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40444,11 +40444,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -5.2,
+      "absError": 5.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40469,11 +40469,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40494,11 +40494,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.9,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -222.3,
+      "absError": 222.3,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40519,11 +40519,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.9,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.1,
+      "absError": 2.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40544,11 +40544,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 0.94,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -74.1,
+      "absError": 74.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40569,11 +40569,11 @@
       "leagueAvgValue": 0.415,
       "matchupFactor": 0.94,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -38.9,
+      "absError": 38.9,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40594,11 +40594,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.9,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -77.2,
+      "absError": 77.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40619,11 +40619,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.9,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -4.4,
+      "absError": 4.4,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40644,11 +40644,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.9,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -37.7,
+      "absError": 37.7,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40669,11 +40669,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.9,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -3.1,
+      "absError": 3.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40694,11 +40694,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.9,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -35.4,
+      "absError": 35.4,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40719,11 +40719,11 @@
       "leagueAvgValue": 0.41,
       "matchupFactor": 0.9,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -2.2,
+      "absError": 2.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40744,11 +40744,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.1,
+      "absError": 6.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40769,11 +40769,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -0.1,
+      "absError": 0.1,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40794,11 +40794,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.2,
+      "absError": 6.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40819,11 +40819,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40844,11 +40844,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Medium",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": -6.2,
+      "absError": 6.2,
+      "assumedZero": true
     },
     {
       "gameId": 401934104,
@@ -40869,11 +40869,11 @@
       "leagueAvgValue": 0.151,
       "matchupFactor": 1.0,
       "confidence": "Low",
-      "actual": null,
-      "settledAt": null,
-      "error": null,
-      "absError": null,
-      "assumedZero": false
+      "actual": 0.0,
+      "settledAt": "2026-12-11T04:57:42.737773+00:00",
+      "error": 0.0,
+      "absError": 0.0,
+      "assumedZero": true
     }
   ]
 }
